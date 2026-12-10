@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14213d">
+  <meta name="description" content="Discover hand-picked shopping deals and useful product offers.">
+  <title>DealDost — Smart Deals, Better Buys</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DealDost home"><span class="brand-mark">D</span><span>DealDost</span></a>
+    <button class="install" id="installBtn" hidden>Install app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">SMART DEALS. BETTER BUYS.</p>
+      <h1>Find your next<br><span>good deal.</span></h1>
+      <p class="hero-copy">Hand-picked finds, useful prices and simple shopping links — all in one place.</p>
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search phones, fashion, home..." autocomplete="off">
+      </label>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">BROWSE</p><h2>Shop by category</h2></div>
+      </div>
+      <div class="categories" id="categories">
+        <button class="category active" data-category="All">✨<span>All</span></button>
+        <button class="category" data-category="Electronics">📱<span>Electronics</span></button>
+        <button class="category" data-category="Fashion">👟<span>Fashion</span></button>
+        <button class="category" data-category="Home">🏠<span>Home</span></button>
+        <button class="category" data-category="Accessories">🎧<span>Accessories</span></button>
+      </div>
+    </section>
+
+    <section class="section deals-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">UPDATED FINDS</p><h2>Popular picks</h2></div>
+        <span class="demo-tag">DEMO PRODUCTS</span>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty" id="emptyState" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="how">
+      <div class="how-icon">💡</div>
+      <div><h2>How DealDost works</h2><p>Compare the details, tap “View deal” and complete your purchase on the retailer’s website.</p></div>
+    </section>
+
+    <section class="disclosure">
+      <strong>Affiliate disclosure</strong>
+      <p>Some links may be affiliate links. If you buy through them, DealDost may earn a commission at no extra cost to you. Prices and availability can change; always confirm them on the retailer’s website.</p>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> DealDost</span><span>Made to help you shop smarter.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
